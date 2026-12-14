@@ -3,7 +3,7 @@
     "type": "library",
     "require": {
         "php": ">=8.0",
-        "sentry/sentry": ">=4.0"
+        "sentry/sentry": "^4.0"
     },
     "minimum-stability": "stable",
     "autoload": {
