@@ -77,7 +77,7 @@ class SentryLogger extends Logger implements ILogger
             if (!in_array($level, $this->allowedLevel, true)) {
                 return;
             }
-            Sentry\configureScope(function (Sentry\State\Scope $scope): void {
+            Sentry\configureIsolationScope(function (Sentry\State\IsolationScope $scope): void {
                 // add user info into scope if available
                 if ($this->user->isLoggedIn()) {
                     $userFields = ['id' => $this->user->getIdentity()->getId()];
